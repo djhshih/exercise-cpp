@@ -38,15 +38,8 @@ questions:
 
 ## Problem Solving ##
 
-Write a program that finds the fourth most frequent value 
-in an integer array. In the case of ties in frequency among multiple values, 
-return the smallest of such values.
+Implement a function for each of the following:
 
-For example, given the values (as command-line argument inputs)
-
-    4 4 1 2 2 2 2 3 3 3 5 5 5 6 1 5 9
-
-the program should print
-
-    1
-
+1. To convert a column-major dense matrix to a lower triangular matrix, representing the data multiple slices: diagonal slice, first off-diagonal slice, second off diagonal slice, etc.
+2. To write the lower triangular matrix to a binary file as a vector with appropriate metadata for reconstruction.
+3. To read the lower triangular matrix from the binary file.
