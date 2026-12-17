@@ -40,6 +40,6 @@ questions:
 
 Implement a function for each of the following:
 
-1. To convert a column-major dense matrix to a lower triangular matrix, representing the data multiple slices: diagonal slice, first off-diagonal slice, second off diagonal slice, etc.
+1. To convert a column-major dense matrix to a lower triangular matrix, supporting efficient retrieval of each diagonal slice of the matrix: main diagonal slice, first off-diagonal slice, second off diagonal slice, etc.
 2. To write the lower triangular matrix to a binary file as a vector with appropriate metadata for reconstruction.
 3. To read the lower triangular matrix from the binary file.
